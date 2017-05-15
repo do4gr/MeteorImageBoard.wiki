@@ -1,1 +1,7 @@
-Name Roles
+## Why group roles?
+We use them in order to equitably split this project's responsibilities.
+
+Each contributor's role reflects her/his responsibility to this project.
+
+## Where are the contributor's group roles listed?
+You can find them in [GroupMembers.md](https://github.com/do4gr/MeteorImageBoard/blob/master/GroupMembers.md) at the root of this repository.
