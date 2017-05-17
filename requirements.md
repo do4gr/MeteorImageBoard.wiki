@@ -3,9 +3,25 @@ DBs: Users,PostItems
 -login/register system
 	register: insert entry in database
 	login: fetch entry form database sent it to client
+        email-passwort login
+
 
 -nav bar
-	routing
+	routing logo / name
+        hot / trending / new 
+        groups / topics
+        search
+        login (w. thumbnail)
+
+
+categories - filter with categories
+           - hashtags
+
+groups     - groups of persons
+
+topics     - topics
+
+
 
 -list view of all posts
 	fetch all the database entries of one user and display it
@@ -28,6 +44,7 @@ DBs: Users,PostItems
 
 -comment have a time stamp, points, down and upgrading button, 
 	reply button -> input field appears, designed like the comment input but with @user already inserted
+        extra screen or not?  notifications for upvotes/comments/replies
 
 -upload post (drop or upload file) file can be (picture, video or meme)
 	browse or drop a file and add a title
@@ -46,9 +63,22 @@ every profile has settings option with account settings (@mail, name, )
 	password settings (change password)
 	profile (profile picture (browse or default), name, gender, birthday, country, connection to other social networks)
 
+karma system
 
+inheritance of group flags for replies, comments etc.
 
+@mentions of users
 
+Data Model:
+user             
+friendr.
+follower
+userEmotion/additional title
+admins
 
+post 
 
+comment
+
+file
 
