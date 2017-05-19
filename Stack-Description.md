@@ -20,6 +20,7 @@ hab da einen account angelegt. auf dem läuft momentan die online version. Aller
 
 React Guide:
 zu ergänzen 
+React Developer Tools Plugin für Chrome ist auch sehr praktisch
 
 graphcool:
 https://www.graph.cool/docs/tutorials/react-apollo-email-oopheesaj9/
