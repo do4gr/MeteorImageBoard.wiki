@@ -10,3 +10,9 @@ ich habe grad mal mit diesem Tutorial rumgespielt:
 https://www.graph.cool/docs/tutorials/react-apollo-email-oopheesaj9/
 
 Das ging zumindest sehr fix. Am Ende hat man eine Seite auf der man images posten kann und ein loginsystem und alles schon mit nem backend. kann ich morgen früh mal zeigen. 
+
+admin panel for graphql
+https://marmelab.com/blog/2017/06/01/aor-graphql.html
+
+graphql fake data generator (die gql version vom faker den die erste gruppe benutzt hat)
+https://github.com/APIs-guru/graphql-faker/blob/master/README.md
