@@ -1,11 +1,19 @@
 # Karma + Algorithm for Lists
 
-## Karma
+## Karma for Posts
 ### Upvote: +5
 ### Downvote: -5
 ### Comment: +2 (doesn't matter if negative or positive)
 
-Karma = (Upvotes.count - Downvotes.count) * 5 + Comments.count 
+KarmaForPosts = (Upvotes.count - Downvotes.count) * 5 + Comments.count 
+
+## Karma for Users
+### Sum of post's Karma
+### outgoing Upvote: +2
+### outgoing Downvote: +2
+### outgoing Comment: +5 
+
+KarmaForUser = Sum(myPosts.karma) + 2*(myUpvotes.count+myDownvotes.count) + 5*(myComments.count)
 
 ## List Algorithm
 
