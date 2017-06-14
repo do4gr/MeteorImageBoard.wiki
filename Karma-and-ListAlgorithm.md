@@ -9,9 +9,9 @@ KarmaForPosts = (Upvotes.count - Downvotes.count) * 5 + Comments.count
 
 ## Karma for Users
 ### Sum of post's Karma
-### outgoing Upvote: +2
-### outgoing Downvote: +2
-### outgoing Comment: +5 
+### Outgoing Upvote: +2
+### Outgoing Downvote: +2
+### Outgoing Comment: +5 
 
 KarmaForUser = Sum(myPosts.karma) + 2*(myUpvotes.count+myDownvotes.count) + 5*(myComments.count)
 
