@@ -15,7 +15,7 @@ fehlerbehandlung - eingabe, null/loading -
 komments - optimistic +?
 content generator -
 
--> + verteilt  - wird aufgeschoben
+-> + verteilt;  - wird aufgeschoben
 _____________________________________________________________________
 richard?{
     kategories/tags im dropdown automatisch nach karmasystem erstellen (anzahl posts oder upvotes als alternative möglich)
