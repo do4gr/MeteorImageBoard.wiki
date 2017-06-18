@@ -31,7 +31,7 @@ johanna{
 
 Matthias{
     suche:
-        nach titel und text (evtl created at desc)
+        nach titel, text und user (evtl created at desc)
     mit samira comments optimistic qi und testen
 }
 
